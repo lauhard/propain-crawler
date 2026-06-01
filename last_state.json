@@ -1,0 +1,966 @@
+{
+  "last_check": "2026-06-01T12:12:11",
+  "all_available": false,
+  "options": {
+    "A002977": {
+      "name": "Funky Oyster",
+      "category": "Rahmenfarbe",
+      "available": true,
+      "status_text": "Matt"
+    },
+    "A002985": {
+      "name": "Dirty Mustard",
+      "category": "Rahmenfarbe",
+      "available": false,
+      "status_text": "Matt"
+    },
+    "A002787": {
+      "name": "Venom Black",
+      "category": "Rahmenfarbe",
+      "available": false,
+      "status_text": "Matt"
+    },
+    "A002978": {
+      "name": "Funky Oyster",
+      "category": "Rahmenfarbe",
+      "available": true,
+      "status_text": "Matt"
+    },
+    "A002986": {
+      "name": "Dirty Mustard",
+      "category": "Rahmenfarbe",
+      "available": false,
+      "status_text": "Matt"
+    },
+    "A002788": {
+      "name": "Venom Black",
+      "category": "Rahmenfarbe",
+      "available": true,
+      "status_text": "Matt"
+    },
+    "A002979": {
+      "name": "Funky Oyster",
+      "category": "Rahmenfarbe",
+      "available": true,
+      "status_text": "Matt"
+    },
+    "A002987": {
+      "name": "Dirty Mustard",
+      "category": "Rahmenfarbe",
+      "available": true,
+      "status_text": "Matt"
+    },
+    "A002789": {
+      "name": "Venom Black",
+      "category": "Rahmenfarbe",
+      "available": true,
+      "status_text": "Matt"
+    },
+    "A002980": {
+      "name": "Funky Oyster",
+      "category": "Rahmenfarbe",
+      "available": true,
+      "status_text": "Matt"
+    },
+    "A002988": {
+      "name": "Dirty Mustard",
+      "category": "Rahmenfarbe",
+      "available": true,
+      "status_text": "Matt"
+    },
+    "A002790": {
+      "name": "Venom Black",
+      "category": "Rahmenfarbe",
+      "available": true,
+      "status_text": "Matt"
+    },
+    "A002506": {
+      "name": "Diamond Black",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz"
+    },
+    "A002505": {
+      "name": "Venom Black",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Matt"
+    },
+    "A002503": {
+      "name": "White",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz"
+    },
+    "A002502": {
+      "name": "White",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Matt"
+    },
+    "A002507": {
+      "name": "Chrome",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz"
+    },
+    "A002501": {
+      "name": "Rainbow Chrome",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz"
+    },
+    "A002481": {
+      "name": "Shakima Gold",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz, Metallic"
+    },
+    "A002500": {
+      "name": "Racing Orange",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz"
+    },
+    "A002486": {
+      "name": "Ultimate Red",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz, Metallic"
+    },
+    "A002495": {
+      "name": "Swedish Yellow",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Matt"
+    },
+    "A002489": {
+      "name": "Silver",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Matt, Metallic"
+    },
+    "A002646": {
+      "name": "Metal Grey",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz, Metallic"
+    },
+    "A002504": {
+      "name": "Moon Grey",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz"
+    },
+    "A002499": {
+      "name": "Dark Grey",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz"
+    },
+    "A002496": {
+      "name": "Deep Blue",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz"
+    },
+    "A002644": {
+      "name": "Midnight Blue",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Matt"
+    },
+    "A002647": {
+      "name": "Polar Blue",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Matt"
+    },
+    "A002645": {
+      "name": "Desert Rose",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Matt"
+    },
+    "A002648": {
+      "name": "Magic Mauve",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz"
+    },
+    "A002643": {
+      "name": "Pastel Lime",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Matt"
+    },
+    "A002639": {
+      "name": "Safari",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz"
+    },
+    "A002649": {
+      "name": "Sage Green",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz"
+    },
+    "A002642": {
+      "name": "Terracotta",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz, Metallic"
+    },
+    "A002641": {
+      "name": "Thyme",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz"
+    },
+    "17928": {
+      "name": "Diamond Black",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz"
+    },
+    "17929": {
+      "name": "Venom Black",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Matt"
+    },
+    "A002190": {
+      "name": "White",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz"
+    },
+    "A002191": {
+      "name": "White",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Matt"
+    },
+    "17927": {
+      "name": "Chrome",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz"
+    },
+    "A002189": {
+      "name": "Rainbow Chrome",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz"
+    },
+    "A002467": {
+      "name": "Shakima Gold",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz, Metallic"
+    },
+    "17931": {
+      "name": "Racing Orange",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz"
+    },
+    "A002487": {
+      "name": "Ultimate Red",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz, Metallic"
+    },
+    "A002493": {
+      "name": "Swedish Yellow",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Matt"
+    },
+    "A002490": {
+      "name": "Silver",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Matt, Metallic"
+    },
+    "A002196": {
+      "name": "Metal Grey",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz, Metallic"
+    },
+    "17938": {
+      "name": "Moon Grey",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz"
+    },
+    "A002187": {
+      "name": "Dark Grey",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz"
+    },
+    "A002497": {
+      "name": "Deep Blue",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz"
+    },
+    "A002194": {
+      "name": "Midnight Blue",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Matt"
+    },
+    "A002614": {
+      "name": "Polar Blue",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Matt"
+    },
+    "A002193": {
+      "name": "Desert Rose",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Matt"
+    },
+    "A002195": {
+      "name": "Heavy Berry",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz, Metallic"
+    },
+    "A002631": {
+      "name": "Heavy Berry",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Matt, Metallic"
+    },
+    "A002616": {
+      "name": "Magic Mauve",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz"
+    },
+    "A002192": {
+      "name": "Pastel Lime",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Matt"
+    },
+    "17937": {
+      "name": "Safari",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz"
+    },
+    "A002618": {
+      "name": "Sage Green",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz"
+    },
+    "A002220": {
+      "name": "Terracotta",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz, Metallic"
+    },
+    "A002221": {
+      "name": "Thyme",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz"
+    },
+    "16956": {
+      "name": "Diamond Black",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz"
+    },
+    "16957": {
+      "name": "Venom Black",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Matt"
+    },
+    "A001346": {
+      "name": "White",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz"
+    },
+    "A001347": {
+      "name": "White",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Matt"
+    },
+    "A001332": {
+      "name": "Chrome",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz"
+    },
+    "A001336": {
+      "name": "Rainbow Chrome",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz"
+    },
+    "A002482": {
+      "name": "Shakima Gold",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz, Metallic"
+    },
+    "16959": {
+      "name": "Racing Orange",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz"
+    },
+    "A002488": {
+      "name": "Ultimate Red",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz, Metallic"
+    },
+    "A002494": {
+      "name": "Swedish Yellow",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Matt"
+    },
+    "A002491": {
+      "name": "Silver",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Matt, Metallic"
+    },
+    "A002186": {
+      "name": "Metal Grey",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz, Metallic"
+    },
+    "17940": {
+      "name": "Moon Grey",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz"
+    },
+    "A001349": {
+      "name": "Dark Grey",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz"
+    },
+    "A002498": {
+      "name": "Deep Blue",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz"
+    },
+    "A002185": {
+      "name": "Midnight Blue",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Matt"
+    },
+    "A002613": {
+      "name": "Polar Blue",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Matt"
+    },
+    "A002184": {
+      "name": "Desert Rose",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Matt"
+    },
+    "A001334": {
+      "name": "Heavy Berry",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz, Metallic"
+    },
+    "A002632": {
+      "name": "Heavy Berry",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Matt, Metallic"
+    },
+    "A002615": {
+      "name": "Magic Mauve",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz"
+    },
+    "A002183": {
+      "name": "Pastel Lime",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Matt"
+    },
+    "17939": {
+      "name": "Safari",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz"
+    },
+    "A002617": {
+      "name": "Sage Green",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz"
+    },
+    "A001335": {
+      "name": "Terracotta",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz, Metallic"
+    },
+    "A001348": {
+      "name": "Thyme",
+      "category": "Decalfarbe",
+      "available": true,
+      "status_text": "Glanz"
+    },
+    "16983": {
+      "name": "Chrome",
+      "category": "Emblem",
+      "available": true,
+      "status_text": ""
+    },
+    "18249": {
+      "name": "Oilslick",
+      "category": "Emblem",
+      "available": true,
+      "status_text": ""
+    },
+    "16982": {
+      "name": "Diamond Black",
+      "category": "Emblem",
+      "available": true,
+      "status_text": ""
+    },
+    "16981": {
+      "name": "Venom Black",
+      "category": "Emblem",
+      "available": true,
+      "status_text": ""
+    },
+    "A002484": {
+      "name": "Shakima Gold",
+      "category": "Emblem",
+      "available": true,
+      "status_text": ""
+    },
+    "A003372": {
+      "name": "Avinox M2",
+      "category": "Drive Unit",
+      "available": true,
+      "status_text": ""
+    },
+    "A003282": {
+      "name": "Avinox M2S",
+      "category": "Drive Unit",
+      "available": false,
+      "status_text": "Innerhalb von zwei Wochen wieder bestellbar."
+    },
+    "A003306": {
+      "name": "Avinox 600 Wh Akku",
+      "category": "Battery",
+      "available": true,
+      "status_text": ""
+    },
+    "A003307": {
+      "name": "Avinox 800 Wh Akku",
+      "category": "Battery",
+      "available": false,
+      "status_text": "Innerhalb von zwei Wochen wieder bestellbar."
+    },
+    "A002775": {
+      "name": "Avinox DPC100",
+      "category": "Display",
+      "available": true,
+      "status_text": ""
+    },
+    "A002777": {
+      "name": "Avinox DP100",
+      "category": "Display",
+      "available": false,
+      "status_text": "Innerhalb von zwei Wochen wieder bestellbar."
+    },
+    "A002765": {
+      "name": "Avinox Ladegerät 4A / 168 W",
+      "category": "Ladegerät",
+      "available": true,
+      "status_text": ""
+    },
+    "A002766": {
+      "name": "Avinox Schnelladegerät 12 A / 508 W",
+      "category": "Ladegerät",
+      "available": true,
+      "status_text": ""
+    },
+    "EU%!EK3AL": {
+      "name": "EU",
+      "category": "Ladegerät-Stecker",
+      "available": true,
+      "status_text": "Typ F"
+    },
+    "UK%!EK3AL": {
+      "name": "UK",
+      "category": "Ladegerät-Stecker",
+      "available": true,
+      "status_text": "Typ G"
+    },
+    "A002758": {
+      "name": "Controller links",
+      "category": "Controller",
+      "available": true,
+      "status_text": ""
+    },
+    "A002757": {
+      "name": "Controller links und rechts",
+      "category": "Controller",
+      "available": true,
+      "status_text": ""
+    },
+    "A001885": {
+      "name": "RockShox Domain",
+      "category": "Federgabel",
+      "available": true,
+      "status_text": ""
+    },
+    "A002693": {
+      "name": "Öhlins RXF 38",
+      "category": "Federgabel",
+      "available": true,
+      "status_text": ""
+    },
+    "A003034": {
+      "name": "RockShox ZEB ULTIMATE Electric Red",
+      "category": "Federgabel",
+      "available": true,
+      "status_text": ""
+    },
+    "A003160": {
+      "name": "Fox 38 GripX2 Factory",
+      "category": "Federgabel",
+      "available": true,
+      "status_text": ""
+    },
+    "A003086": {
+      "name": "Fox Podium GripX2 Factory",
+      "category": "Federgabel",
+      "available": false,
+      "status_text": "Innerhalb von zwei Wochen wieder bestellbar."
+    },
+    "A003037": {
+      "name": "RockShox Super Deluxe Base",
+      "category": "Dämpfer",
+      "available": true,
+      "status_text": ""
+    },
+    "A003038": {
+      "name": "RockShox Vivid Ultimate",
+      "category": "Dämpfer",
+      "available": true,
+      "status_text": ""
+    },
+    "variant-unset": {
+      "name": "ERGON SM Sport Gel Women Stealth",
+      "category": "Sattel",
+      "available": true,
+      "status_text": "Sitzknochenabstand 9-12 cm"
+    },
+    "A003169": {
+      "name": "Fox Float X2 Factory",
+      "category": "Dämpfer",
+      "available": true,
+      "status_text": ""
+    },
+    "A003376": {
+      "name": "Kurze Kettenstreben",
+      "category": "Ausfallenden",
+      "available": true,
+      "status_text": ""
+    },
+    "A003377": {
+      "name": "Lange Kettenstreben",
+      "category": "Ausfallenden",
+      "available": true,
+      "status_text": ""
+    },
+    "A003264": {
+      "name": "SRAM Eagle 70 Transmission",
+      "category": "Antrieb",
+      "available": true,
+      "status_text": ""
+    },
+    "A003275": {
+      "name": "Shimano XT",
+      "category": "Antrieb",
+      "available": false,
+      "status_text": "Innerhalb von zwei Wochen wieder bestellbar."
+    },
+    "A003265": {
+      "name": "SRAM Eagle GX Transmission",
+      "category": "Antrieb",
+      "available": true,
+      "status_text": ""
+    },
+    "A003266": {
+      "name": "SRAM Eagle X0 Transmission",
+      "category": "Antrieb",
+      "available": true,
+      "status_text": ""
+    },
+    "A003274": {
+      "name": "SRAM Eagle XX Transmission",
+      "category": "Antrieb",
+      "available": true,
+      "status_text": ""
+    },
+    "A003277": {
+      "name": "Shimano XTR Di2",
+      "category": "Antrieb",
+      "available": true,
+      "status_text": ""
+    },
+    "A003100": {
+      "name": "Sixpack Millenium Grips",
+      "category": "Griffe",
+      "available": true,
+      "status_text": ""
+    },
+    "A001750": {
+      "name": "ERGON GDH Team",
+      "category": "Griffe",
+      "available": true,
+      "status_text": ""
+    },
+    "A003292": {
+      "name": "OneUp Stem",
+      "category": "Vorbau",
+      "available": true,
+      "status_text": ""
+    },
+    "16818": {
+      "name": "Sixpack Millenium 35",
+      "category": "Vorbau",
+      "available": true,
+      "status_text": ""
+    },
+    "A002743": {
+      "name": "Sixpack Millenium 45",
+      "category": "Vorbau",
+      "available": true,
+      "status_text": ""
+    },
+    "A000204": {
+      "name": "Sixpack Millenium 35 ICR",
+      "category": "Vorbau",
+      "available": true,
+      "status_text": ""
+    },
+    "A000205": {
+      "name": "Sixpack Millenium 50 ICR",
+      "category": "Vorbau",
+      "available": true,
+      "status_text": ""
+    },
+    "A002880": {
+      "name": "Acros Classic",
+      "category": "Headset",
+      "available": true,
+      "status_text": ""
+    },
+    "A003305": {
+      "name": "Cane Creek Hellbender 70",
+      "category": "Headset",
+      "available": true,
+      "status_text": ""
+    },
+    "A003126": {
+      "name": "Sixpack ICR",
+      "category": "Headset",
+      "available": true,
+      "status_text": ""
+    },
+    "A002883": {
+      "name": "Sixpack ICR",
+      "category": "Headset",
+      "available": false,
+      "status_text": "Innerhalb von zwei Wochen wieder bestellbar."
+    },
+    "%!Nkamikaze": {
+      "name": "Sixpack Kamikaze",
+      "category": "Sattel",
+      "available": true,
+      "status_text": ""
+    },
+    "A002590": {
+      "name": "ERGON SM10 Enduro Neo",
+      "category": "Sattel",
+      "available": true,
+      "status_text": ""
+    },
+    "11858": {
+      "name": "Diamondblack",
+      "category": "Sattelfarbe",
+      "available": false,
+      "status_text": ""
+    },
+    "11874": {
+      "name": "Granit",
+      "category": "Sattelfarbe",
+      "available": false,
+      "status_text": ""
+    },
+    "11873": {
+      "name": "Badmint",
+      "category": "Sattelfarbe",
+      "available": true,
+      "status_text": ""
+    },
+    "15712": {
+      "name": "Petrol",
+      "category": "Sattelfarbe",
+      "available": true,
+      "status_text": ""
+    },
+    "11868": {
+      "name": "Orbitblue",
+      "category": "Sattelfarbe",
+      "available": true,
+      "status_text": ""
+    },
+    "11875": {
+      "name": "Marsred",
+      "category": "Sattelfarbe",
+      "available": true,
+      "status_text": ""
+    },
+    "11869": {
+      "name": "Berry",
+      "category": "Sattelfarbe",
+      "available": true,
+      "status_text": ""
+    },
+    "11872": {
+      "name": "Racing Orange",
+      "category": "Sattelfarbe",
+      "available": true,
+      "status_text": ""
+    },
+    "A003403": {
+      "name": "SRAM DB 8 Stealth",
+      "category": "Bremsen",
+      "available": true,
+      "status_text": ""
+    },
+    "A001814": {
+      "name": "Magura MT5 Performance",
+      "category": "Bremsen",
+      "available": true,
+      "status_text": ""
+    },
+    "A003014": {
+      "name": "Formula Cura 4 TFRA/FCS",
+      "category": "Bremsen",
+      "available": true,
+      "status_text": ""
+    },
+    "A003399": {
+      "name": "SRAM Maven Base",
+      "category": "Bremsen",
+      "available": true,
+      "status_text": ""
+    },
+    "A002322": {
+      "name": "Shimano XT M8220",
+      "category": "Bremsen",
+      "available": true,
+      "status_text": ""
+    },
+    "19014": {
+      "name": "Magura MT7 Performance",
+      "category": "Bremsen",
+      "available": true,
+      "status_text": ""
+    },
+    "A003401": {
+      "name": "SRAM Maven Silver",
+      "category": "Bremsen",
+      "available": true,
+      "status_text": ""
+    },
+    "A002323": {
+      "name": "Shimano XTR M9220",
+      "category": "Bremsen",
+      "available": true,
+      "status_text": ""
+    },
+    "A002324": {
+      "name": "Trickstuff Diretissima",
+      "category": "Bremsen",
+      "available": true,
+      "status_text": ""
+    },
+    "A003009": {
+      "name": "NEWMEN Performance 30 Base",
+      "category": "Laufradsatz",
+      "available": true,
+      "status_text": ""
+    },
+    "A003263": {
+      "name": "Crankbrothers  Synthesis Alloy 2.0",
+      "category": "Laufradsatz",
+      "available": true,
+      "status_text": ""
+    },
+    "A003253": {
+      "name": "DT Swiss HX 1700",
+      "category": "Laufradsatz",
+      "available": true,
+      "status_text": ""
+    },
+    "A003254": {
+      "name": "DT Swiss HX 1700",
+      "category": "Laufradsatz",
+      "available": true,
+      "status_text": ""
+    },
+    "A003287": {
+      "name": "Schwalbe Magic Mary/Tacky Chan Radial",
+      "category": "Reifenset",
+      "available": true,
+      "status_text": ""
+    },
+    "A001578": {
+      "name": "Continental Kryptotal FR/RE",
+      "category": "Reifenset",
+      "available": true,
+      "status_text": ""
+    },
+    "17058": {
+      "name": "Schläuche",
+      "category": "Reifen-Setup",
+      "available": true,
+      "status_text": ""
+    },
+    "A001599": {
+      "name": "Sixpack Tubeless Kit",
+      "category": "Reifen-Setup",
+      "available": true,
+      "status_text": ""
+    }
+  }
+}
